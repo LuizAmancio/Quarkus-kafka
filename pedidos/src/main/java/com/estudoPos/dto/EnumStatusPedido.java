@@ -1,0 +1,5 @@
+package com.estudoPos.dto;
+
+public enum EnumStatusPedido {
+    REALIZADO, PAGO, CONFIRMADO, PRONTO, SAIU_PRA_ENTREGA, ENTREGUE, FALHA_NO_PAGAMENTO, PROCESSANDO_PAGAMENTO
+}
